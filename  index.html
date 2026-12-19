@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel Graphics | Creative Designer</title>
+
+<style>
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ scroll-behavior:smooth;
+}
+
+body {
+ background:#101010;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+
+header {
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:20px 7%;
+ background:#171717;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+
+.logo {
+ color:#ffb52e;
+ font-size:21px;
+ font-weight:bold;
+}
+
+nav a {
+ color:white;
+ text-decoration:none;
+ margin-left:12px;
+ font-size:12px;
+}
+
+.hero {
+ padding:100px 8%;
+ min-height:480px;
+ background:radial-gradient(circle at 85% 35%,#59350f,#101010 55%);
+}
+
+.hero small {
+ color:#ffb52e;
+ letter-spacing:3px;
+}
+
+.hero h1 {
+ font-size:43px;
+ line-height:1.2;
+ margin:22px 0;
+}
+
+.hero span,h2 span {
+ color:#ffb52e;
+}
+
+.hero p {
+ color:#ccc;
+ line-height:1.8;
+ max-width:450px;
+}
+
+.btn {
+ display:inline-block;
+ background:#ffb52e;
+ color:#111;
+ padding:14px 25px;
+ border-radius:5px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:25px;
+}
+
+section {
+ padding:70px 8%;
+}
+
+h2 {
+ font-size:30px;
+ margin-bottom:25px;
+}
+
+.about p,.contact p {
+ color:#bbb;
+ line-height:1.9;
+}
+
+.services,.gallery {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:16px;
+}
+
+.service {
+ background:#1d1d1d;
+ border:1px solid #333;
+ padding:25px;
+ border-radius:10px;
+}
+
+.service h3 {
+ color:#ffb52e;
+ margin-bottom:12px;
+}
+
+.service p {
+ color:#bbb;
+ line-height:1.6;
+ font-size:14px;
+}
+
+.design {
+ min-height:180px;
+ border-radius:10px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ font-size:21px;
+ font-weight:bold;
+ padding:15px;
+}
+
+.one {
+ background:linear-gradient(135deg,#8c4415,#f7b33b);
+}
+.two {
+ background:linear-gradient(135deg,#24113c,#8c50b9);
+}
+.three {
+ background:linear-gradient(135deg,#07505b,#36b9a8);
+}
+.four {
+ background:linear-gradient(135deg,#751b3b,#ef718c);
+}
+.five {
+ background:linear-gradient(135deg,#172b50,#527bd0);
+}
+.six {
+ background:linear-gradient(135deg,#47300c,#c99535);
+}
+
+.contact {
+ background:#1c1c1c;
+ text-align:center;
+}
+
+footer {
+ text-align:center;
+ padding:25px;
+ color:#888;
+ font-size:13px;
+}
+
+.whatsapp {
+ display:inline-block;
+ background:#25a45a;
+ color:white;
+ padding:15px 25px;
+ border-radius:6px;
+ text-decoration:none;
+ margin-top:20px;
+}
+
+@media(max-width:500px) {
+ .hero h1 {font-size:35px;}
+ nav a {font-size:10px;margin-left:6px;}
+ section {padding:55px 6%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">EMMANUEL.</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#designs">Portfolio</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <small>WELCOME TO MY CREATIVE WORLD</small>
+ <h1>Creative Ideas.<br>
+ <span>Beautiful Designs.</span><br>
+ Great Results.</h1>
+ <p>
+ I am Emmanuel, a creative graphic designer.
+ I turn simple ideas into beautiful and
+ professional visual designs.
+ </p>
+ <a href="#designs" class="btn">View My Designs</a>
+</div>
+
+<section class="about" id="about">
+ <h2>About <span>Me</span></h2>
+ <p>
+ Hello! I'm Emmanuel, a passionate graphic designer.
+ I create attractive designs that help people
+ and businesses present their ideas beautifully.
+ I love creativity, colours and professional branding.
+ </p>
+</section>
+
+<section id="services">
+ <h2>My <span>Services</span></h2>
+ <div class="services">
+
+  <div class="service">
+   <h3>Logo Design</h3>
+   <p>Unique logos for brands and businesses.</p>
+  </div>
+
+  <div class="service">
+   <h3>Flyer Design</h3>
+   <p>Beautiful promotional flyers for events and businesses.</p>
+  </div>
+
+  <div class="service">
+   <h3>Birthday Designs</h3>
+   <p>Creative birthday flyers and celebration graphics.</p>
+  </div>
+
+  <div class="service">
+   <h3>Branding</h3>
+   <p>Professional visual identity for businesses.</p>
+  </div>
+
+  <div class="service">
+   <h3>Social Media Designs</h3>
+   <p>Eye-catching posts and promotional graphics.</p>
+  </div>
+
+  <div class="service">
+   <h3>Invitation Cards</h3>
+   <p>Beautiful invitation cards for special occasions.</p>
+  </div>
+
+ </div>
+</section>
+
+<section id="designs">
+ <h2>My Creative <span>Portfolio</span></h2>
+ <p style="color:#aaa;margin-bottom:25px;">
+ A collection of my creative design categories.
+ </p>
+
+ <div class="gallery">
+  <div class="design one">LOGO DESIGNS</div>
+  <div class="design two">FLYER DESIGNS</div>
+  <div class="design three">BRANDING</div>
+  <div class="design four">BIRTHDAY DESIGNS</div>
+  <div class="design five">SOCIAL MEDIA</div>
+  <div class="design six">INVITATION CARDS</div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2>Let's Work <span>Together</span></h2>
+ <p>
+ Have a design project or creative idea?
+ Let's make something beautiful!
+ </p>
+
+ <a class="whatsapp"
+ href="https://wa.me/2340000000000">
+ Contact Me on WhatsApp
+ </a>
+</section>
+
+<footer>
+ © 2026 Emmanuel Graphics. All Rights Reserved.
+</footer>
+
+</body>
+</html>
